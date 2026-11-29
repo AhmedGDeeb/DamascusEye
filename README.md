@@ -1,5 +1,9 @@
 ## Program: Syria Tech Harvest — Season 3
 
+<div align="center">
+  <img src="./docs/logo/svg/logo-stacked-on-dark.svg" alt="DamascusEye Logo" width="300">
+</div>
+
 This project is being developed as part of **Syria Tech Harvest — Season 3**, a free technical training program and national platform for turning local challenges into innovative technical solutions. The program brings together creative youth with owners of real-world challenges to produce prototypes of practical, applicable solutions with sustainable impact.
 
 **Program details:**
@@ -7,7 +11,7 @@ This project is being developed as part of **Syria Tech Harvest — Season 3**, 
 - **Activity type:** Challenge-Based Competition
 - **Supported and funded by:** United Nations Population Fund (UNFPA Syria)
 - **Camp start date:** Tuesday, 27/10/2026
-- **Program duration:** Six weeks
+- **Program duration:** Six weeks (Concluding November 30, 2026)
 - **Team size:** 2 to 3 members
 - **Timing:** Intermittent evening sessions
 - **Training location:** Damascus — [Digit Center](https://digit-sy.com/en), Kafr Sousa, Carlton Roundabout, after the National Hospital
@@ -20,6 +24,41 @@ This project is being developed as part of **Syria Tech Harvest — Season 3**, 
 **Evaluation criteria:** Understanding of the problem, quality of the solution, applicability, and balance of roles within the team.
 
 **Selected community challenges:** This project addresses the following challenges from the Damascus Governorate complaint list: encroachments harming public rights (5,494 complaints), old abandoned vehicles requiring removal (2,257 complaints), unlicensed parking space occupation (1,941 complaints), and accumulated waste (2,383 complaints).
+
+---
+
+## System Architecture
+
+### Network Architecture
+The system utilizes a two-tier ESP32 architecture. Edge nodes communicate wirelessly via ESP-NOW to a central Gateway (Receiver), which then transmits the data over MQTT/WIFI to the server for processing and dashboard visualization.
+
+![Network Architecture](<docs/Network Architecture.JPG>)
+*(Image: ESP32 Edge Transmitter -> ESP32 Gateway Receiver -> Server -> Dashboard)*
+
+---
+
+## Project Showcase
+
+### Dashboard & Interface
+The web-based dashboard provides a comprehensive overview of network status, detected violations, and pilot decisions. It includes detailed views for images, AI detection results, and violation management.
+
+**Overview & Analytics**
+![Dashboard Overview](<software/server/dashboard images/Picture1.png>)
+
+**Images & Detection Gallery**
+![Images and Detection](<software/server/dashboard images/Picture2.png>)
+
+**Violation Details & AI Bounding Boxes**
+![Violation Details](<software/server/dashboard images/Picture3.png>)
+
+### Hardware & Firmware Design
+The physical enclosure and edge node hardware were custom-designed to house the ESP32, sensors, and camera modules. The design was modeled in Tinkercad and prepared for 3D printing using Creality Print.
+
+**3D Enclosure Design (Tinkercad)**
+![Tinkercad Design](<hardware/casing-v1.0/tinkercad-splited.JPG>)
+
+**3D Print Preparation & Slicing (Creality Print)**
+![3D Print Slicing](<hardware/casing-v1.0/Screenshot 2026-11-25 014738.png>)
 
 ---
 
@@ -37,7 +76,7 @@ This project is being developed as part of **Syria Tech Harvest — Season 3**, 
 
 | Name | Title | Responsibility | Background | Contact |
 |------|-------|----------------|------------|---------|
-| Ali Shawqal | **CMO** (Chief Marketing Officer) | Business logic,  public face: user interface, outreach, and presentation | B.Sc. Civil Engineer; M.Sc. Urban Planning (Urban Engineering & Sustainable Urban Development); MBA | ali2damas@gmail.com · 0932047725 · [LinkedIn](https://www.linkedin.com/in/ali-shawqal) |
+| Ali Shawqal | **CMO** (Chief Marketing Officer) | Business logic, public face: user interface, outreach, and presentation | B.Sc. Civil Engineer; M.Sc. Urban Planning (Urban Engineering & Sustainable Urban Development); MBA | ali2damas@gmail.com · 0932047725 · [LinkedIn](https://www.linkedin.com/in/ali-shawqal) |
 | Ahmad Deeb | **CTO** (Chief Technology Officer) | Technical software: AI/Expert Systems, networking, platform architecture | Civil Engineer; AI Engineer; Master in Networking | ahmaddeebdev@gmail.com · [LinkedIn](https://www.linkedin.com/in/ahmad-deeb-13699b39a/) |
 | Yousef Alkurabi | **CDO** (Chief Design Officer) | 3D modeling and printing, edge hardware enclosure and physical design | Civil Engineer | Korabika1998@outlook.com · 0958210581 · [LinkedIn](https://www.linkedin.com/in/yousef-alkurabi-93779819b) |
 | Diaa Al Din Aldebes | **CPO** (Chief Product Officer) | Work interface, operations, and decision-support integration | Civil Engineer | diaa.aldebes@gmail.com · 0931493195 · [LinkedIn](https://www.linkedin.com/in/diaa-al-din-aldebes-000b2a295) |
@@ -50,18 +89,18 @@ This project is being developed as part of **Syria Tech Harvest — Season 3**, 
 
 | Phase | Deliverable | Status |
 |-------|-------------|--------|
-| **Phase 1: Ideation & Research** | Problem definition and justification | 🕐 |
-| | Stakeholder Map | 🕐 |
-| | User Personas | 🕐 |
-| | Initial Feasibility Assessment | 🕐 |
-| | Value Proposition Canvas | 🕐 |
-| **Phase 2: Prototyping & MVP** | Prototype plan and specifications | ⬜ |
-| | Technical designs and schematics | ⬜ |
-| | Testable working prototype | ⬜ |
-| | Test results and technical challenges log | ⬜ |
-| | Improved prototype version | ⬜ |
-| **Phase 3: Presentation & Demo** | Professional Pitch Deck | ⬜ |
-| | Live Demo preparation | ⬜ |
+| **Phase 1: Ideation & Research** | Problem definition and justification | ✅ |
+| | Stakeholder Map | ✅ |
+| | User Personas | ✅ |
+| | Initial Feasibility Assessment | ✅ |
+| | Value Proposition Canvas | ✅ |
+| **Phase 2: Prototyping & MVP** | Prototype plan and specifications | ✅ |
+| | Technical designs and schematics | ✅ |
+| | Testable working prototype | ✅ |
+| | Test results and technical challenges log | ✅ |
+| | Improved prototype version | ✅ |
+| **Phase 3: Presentation & Demo** | Professional Pitch Deck | ✅ |
+| | Live Demo preparation | 🕐 |
 
 ---
 
@@ -69,32 +108,26 @@ This project is being developed as part of **Syria Tech Harvest — Season 3**, 
 
 **Status legend:** ⬜ Not started · 🕐 In progress · 🔍 Review · ✅ Done
 
-The project starts **November 1, 2026**, organized into **6 one-week sprints**.
+The project starts **November 1, 2026**, and concludes on **November 30, 2026**, organized into **5 one-week sprints** (with the final presentation at the end of week 5 / beginning of week 6).
 
 | Epic | Sprint | Dates | Status |
 |------|--------|-------|--------|
-| Epic 1: Edge Node Hardware & Firmware | Sprint 1 | Nov 1 – Nov 7, 2026 | 🕐 |
-| Epic 2: ESP-NOW Network Layer | Sprint 1 | Nov 1 – Nov 7, 2026 | ⬜ |
-| Epic 8: Repository README & Docs | Sprint 1 | Nov 1 – Nov 7, 2026 | ⬜ |
-| Epic 3: Backend Platform | Sprint 2 | Nov 8 – Nov 14, 2026 | ⬜ |
-| Epic 4: Detection Modules (Waste, Encroachment) | Sprint 2 | Nov 8 – Nov 14, 2026 | ⬜ |
-| Epic 6: Dashboard (alerts list, detail) | Sprint 3 | Nov 15 – Nov 21, 2026 | ⬜ |
-| Epic 5: Privacy Layer | Sprint 4 | Nov 22 – Nov 28, 2026 | ⬜ |
-| Epic 6: Dashboard (map, thresholds, priority view) | Sprint 4 | Nov 22 – Nov 28, 2026 | ⬜ |
-| Epic 7: Deployment & Pilot Scope | Sprint 5 | Nov 29 – Dec 5, 2026 | ⬜ |
-| Epic 8: Proposal & Demo Video | Sprint 6 | Dec 6 – Dec 12, 2026 | ⬜ |
-
----
-
-## Project Board
-
-Track progress on the [DamasucEye Kanban board](https://github.com/users/AhmedGDeeb/projects/5/views/2).
+| Epic 1: Edge Node Hardware & Firmware | Sprint 1 | Nov 1 – Nov 6, 2026 | ✅ |
+| Epic 2: ESP-NOW Network Layer | Sprint 1 | Nov 1 – Nov 6, 2026 | ✅ |
+| Epic 8: Repository README & Docs | Sprint 1 | Nov 1 – Nov 6, 2026 | ✅ |
+| Epic 3: Backend Platform | Sprint 2 | Nov 7 – Nov 12, 2026 | ✅ |
+| Epic 4: Detection Modules (Waste, Encroachment) | Sprint 2 | Nov 7 – Nov 12, 2026 | ✅ |
+| Epic 6: Dashboard (alerts list, detail) | Sprint 3 | Nov 13 – Nov 18, 2026 | ✅ |
+| Epic 5: Privacy Layer | Sprint 3 | Nov 13 – Nov 18, 2026 | ✅ |
+| Epic 6: Dashboard (map, thresholds, priority view) | Sprint 4 | Nov 19 – Nov 24, 2026 | ✅ |
+| Epic 7: Deployment & Pilot Scope | Sprint 4 | Nov 19 – Nov 24, 2026 | ✅ |
+| Epic 8: Proposal & Demo Video | Sprint 5 | Nov 25 – Nov 30, 2026 | 🕐 |
 
 ---
 
 ## Project Status
 
-🚧 Early development stage — prototype under construction.
+🚧 **MVP Complete** — Hardware, firmware, network, backend, and dashboard are fully integrated. Finalizing pilot scope, presentation materials, and demo video ahead of the November 30 conclusion.
 
 ---
 
