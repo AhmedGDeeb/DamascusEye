@@ -27,6 +27,38 @@ This project is being developed as part of **Syria Tech Harvest — Season 3**, 
 
 ---
 
+## MVP Canvas
+
+The **Minimum Viable Product (MVP)** for DamascusEye is designed as a "Wizard of Oz" pilot—the system appears automated to the end-user, but the core verification and alerting are handled manually by the team. This validates the core assumption: *The Governorate will act on our alerts faster and more often than on manual complaints.*
+
+![MVP Canvas](<docs/share/MVP Canvas — English.jpg>)
+*(Image: Tech Harvest Stage 1 → Stage 2 MVP Canvas)*
+
+### MVP Overview
+*   **Target User:** The government decision-maker (Decision Support Directorate, Damascus Governorate).
+*   **Proposed Solution:** A pilot on a commercial corridor using 3–5 solar-powered ESP32-CAM nodes. These nodes photograph the sidewalk at fixed intervals and relay images via ESP-NOW. A team member manually reviews and scores each image, sending verified alerts to inspectors.
+*   **Timeline:** 4 weeks (Appetite).
+*   **Cost Estimate:** ~$25–$35 per node (ESP32-CAM, solar panel, 18650 cell, 3D-printed case). Total pilot cost: ~$150–$250 for 5 nodes + gateway.
+
+### Key Features (The "Must" Bucket)
+1.  **Solar Edge Nodes:** Captures a sidewalk photo at a fixed interval.
+2.  **ESP-NOW Relay:** Transmits from nodes to one gateway, operating through power and network cuts.
+3.  **Manual Review & Scoring:** A team member reviews images and assigns an impact score per violation (blocked width, duration, repeats).
+4.  **Alerting:** Alerts the Directorate via a weekly hotspot list (WhatsApp + simple dashboard).
+
+### Core Metrics & Success Criteria
+*   **Continue (Success):** If ≥60% of verified alerts get an inspector response within 48h, over 2 weeks.
+*   **Adjust:** If alerts are opened but not acted on (requires changing alert format, scoring, or channel).
+*   **Stop:** If fewer than 20% of alerts lead to any action in 2 weeks.
+
+### Risk Watch: Node Theft
+*   **Mitigation:** Mount nodes ≥3m high on facades (with owner consent).
+*   **Hardware:** Use tamper-proof screws and a "low-value look."
+*   **Monitoring:** Heartbeat signal triggers an alert if a node goes offline.
+*   **Cost Cap:** Cheap parts mean a lost node costs under $35.
+
+---
+
 ## System Architecture
 
 ### Network Architecture
