@@ -12,7 +12,7 @@ This project is being developed as part of **Syria Tech Harvest — Season 3**, 
 - **Supported and funded by:** United Nations Population Fund (UNFPA Syria)
 - **Camp start date:** Tuesday, 27/10/2026
 - **Program duration:** Six weeks (Concluding November 30, 2026)
-- **Team size:** 2 to 3 members
+- **Team size:** 2 to 3 members (Team DamascusEye consists of 4 members)
 - **Timing:** Intermittent evening sessions
 - **Training location:** Damascus — [Digit Center](https://digit-sy.com/en), Kafr Sousa, Carlton Roundabout, after the National Hospital
 - **Organizer:** [Digit](https://digit-sy.com/en) — Powered by [Sanad Youth for Development](https://sanadyouth.org)
@@ -94,6 +94,27 @@ The physical enclosure and edge node hardware were custom-designed to house the 
 
 ---
 
+## Pitch Presentation & Technical Breakdown
+
+Here is a visual overview of the project's system design and hardware architecture as presented to the judging committee.
+
+**Pitch Deck Cover**
+![Presentation Cover](<docs/share/Presentation Cover.png>)
+
+**MVP Canvas — Problem & Users**
+![MVP Canvas - Problem & Users](<docs/share/MVP Canvas - Problem & Users.png>)
+
+**System Design & Technology Selection**
+![System Design](<docs/share/System Design.png>)
+
+**Programming System Interface**
+![Dashboard Overview](<docs/share/Programming System Interface.png>)
+
+**Hardware Design & Modularity**
+![Hardware Design](<docs/share/Hardware Design.png>)
+
+---
+
 ## Technical Architecture (Brief)
 
 - **Edge nodes:** ESP32 + ESP32-CAM + ultrasonic sensor, solar + battery, local change detection to minimize transmissions.
@@ -104,7 +125,25 @@ The physical enclosure and edge node hardware were custom-designed to house the 
 
 ---
 
-## Team
+## Team & Achievements
+
+### The Team in Action
+Our team during the Tech Harvest program, working on the MVP prototype.
+
+![Team Photo](<docs/share/team-photo-1.jpg>)
+
+![Team Photo](<docs/share/team-photo-2.jpg>)
+
+### Program Completion Certificates
+All core team members successfully completed the **Tech Harvest** program, conducted in partnership with the Damascus Governorate (12/10/2026 to 30/11/2026).
+
+<div align="center">
+  <img src="docs\share\Certificate - Yousef Alkurabi.png" alt="Yousef Alkurabi Certificate" width="48%">
+  <img src="docs\share\Certificate - Ahmad Deeb.png" alt="Ahmad Deeb Certificate" width="48%">
+  <img src="docs\share\Certificate - Ali Shawqal.png" alt="Ali Shawqal Certificate" width="48%">
+</div>
+
+### Team Members
 
 | Name | Title | Responsibility | Background | Contact |
 |------|-------|----------------|------------|---------|
@@ -132,7 +171,7 @@ The physical enclosure and edge node hardware were custom-designed to house the 
 | | Test results and technical challenges log | ✅ |
 | | Improved prototype version | ✅ |
 | **Phase 3: Presentation & Demo** | Professional Pitch Deck | ✅ |
-| | Live Demo preparation | 🕐 |
+| | Live Demo preparation | ✅ |
 
 ---
 
@@ -153,13 +192,13 @@ The project starts **November 1, 2026**, and concludes on **November 30, 2026**,
 | Epic 5: Privacy Layer | Sprint 3 | Nov 13 – Nov 18, 2026 | ✅ |
 | Epic 6: Dashboard (map, thresholds, priority view) | Sprint 4 | Nov 19 – Nov 24, 2026 | ✅ |
 | Epic 7: Deployment & Pilot Scope | Sprint 4 | Nov 19 – Nov 24, 2026 | ✅ |
-| Epic 8: Proposal & Demo Video | Sprint 5 | Nov 25 – Nov 30, 2026 | 🕐 |
+| Epic 8: Proposal & Demo Video | Sprint 5 | Nov 25 – Nov 30, 2026 | ✅ |
 
 ---
 
 ## Project Status
 
-🚧 **MVP Complete** — Hardware, firmware, network, backend, and dashboard are fully integrated. Finalizing pilot scope, presentation materials, and demo video ahead of the November 30 conclusion.
+🏆 **Program Completed** — Hardware, firmware, network, backend, and dashboard are fully integrated. The final pitch was successfully presented, and all team members received their official certifications from DIGIT Innovation Center.
 
 ---
 
