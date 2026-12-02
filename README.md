@@ -148,7 +148,7 @@ All core team members successfully completed the **Tech Harvest** program, condu
 | Name | Title | Responsibility | Background | Contact |
 |------|-------|----------------|------------|---------|
 | Ali Shawqal | **CMO** (Chief Marketing Officer) | Business logic, public face: user interface, outreach, and presentation | B.Sc. Civil Engineer; M.Sc. Urban Planning (Urban Engineering & Sustainable Urban Development); MBA | ali2damas@gmail.com · 0932047725 · [LinkedIn](https://www.linkedin.com/in/ali-shawqal) |
-| Ahmad Deeb | **CTO** (Chief Technology Officer) | Technical software: AI/Expert Systems, networking, platform architecture | Civil Engineer; AI Engineer; Master in Networking | ahmaddeebdev@gmail.com · [LinkedIn](https://www.linkedin.com/in/ahmad-deeb-13699b39a/) |
+| Ahmad Deeb | **CTO** (Chief Technology Officer) | Technical software: AI/Expert Systems, networking, platform architecture | Civil Engineer; AI Engineer; Master in Networking | ahmaddeebdev@gmail.com · 0984074032 · [LinkedIn](https://www.linkedin.com/in/ahmad-deeb-13699b39a/) |
 | Yousef Alkurabi | **CDO** (Chief Design Officer) | 3D modeling and printing, edge hardware enclosure and physical design | Civil Engineer | Korabika1998@outlook.com · 0958210581 · [LinkedIn](https://www.linkedin.com/in/yousef-alkurabi-93779819b) |
 | Diaa Al Din Aldebes | **CPO** (Chief Product Officer) | Work interface, operations, and decision-support integration | Civil Engineer | diaa.aldebes@gmail.com · 0931493195 · [LinkedIn](https://www.linkedin.com/in/diaa-al-din-aldebes-000b2a295) |
 
